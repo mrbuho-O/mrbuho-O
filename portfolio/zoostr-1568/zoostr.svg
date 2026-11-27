@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="logo-title logo-description">
+  <title id="logo-title">Zoostr</title>
+  <desc id="logo-description">A lime hearth with a Z cut through it, above the Zoostr wordmark in bone white.</desc>
+  <rect id="background" width="1024" height="1024" fill="#08080a"/>
+  <g id="mark" transform="translate(314 172) scale(1.2375)">
+    <path fill="#c2f53c" fill-rule="evenodd" d="M160 20c40 0 76 16 101 42 25 25 39 59 39 97v105c0 20-16 36-36 36H56c-20 0-36-16-36-36V159c0-38 14-72 39-97 25-26 61-42 101-42Zm-68 89h136v34l-91 74h91v34H92v-34l91-74H92v-34Z"/>
+  </g>
+  <g id="wordmark" transform="translate(180 635) scale(1.38)" fill="none" stroke="#ede9e0" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <path id="letter-z" d="M7 11h66L7 87h67"/>
+    <path id="letter-o-first" d="M130 31c-18 0-31 12-31 28s13 29 31 29 31-13 31-29-13-28-31-28Z"/>
+    <path id="letter-o-second" d="M216 31c-18 0-31 12-31 28s13 29 31 29 31-13 31-29-13-28-31-28Z"/>
+    <path id="letter-s" d="M325 40c-6-6-15-9-26-9-14 0-24 6-24 15 0 13 15 15 24 17 12 2 26 4 26 14 0 8-11 13-26 13-11 0-21-4-29-10"/>
+    <path id="letter-t" d="M363 13v52c0 15 7 23 21 23 6 0 11-2 15-5M346 34h51"/>
+    <path id="letter-r" d="M427 88V33m0 17c9-13 21-19 35-19 5 0 9 1 13 2"/>
+  </g>
+</svg>
