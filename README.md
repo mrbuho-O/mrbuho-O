@@ -2,6 +2,11 @@
 
 I build CSV tools for localization teams and track down bugs in Windows command-line tools. When I report a crash, I include the command that makes it happen.
 
+### Open-source contributions
+
+- My Datasette patch adds an optional relevance sort. In this gear catalogue, searching for `headlamp` brings three headlamps onto the first page. [Before and after](https://github.com/mrbuho-O/datasette/tree/8f222cba04cdc33b361f2f010757962d88c280e9/demos/ranked-catalogue) · [Upstream pull request](https://github.com/simonw/datasette/pull/3132)
+- cmd2 merged my fix for terminal title updates. A background thread can change the title while another prompt is drawing to the same terminal. [Merged pull request](https://github.com/python-cmd2/cmd2/pull/1837)
+
 ### Which dialogue lines changed?
 
 VO Revision Desk compares two dialogue CSVs by line ID and language before a voice-over review. For example, if English line `L14` goes from "Wait here" to "Wait inside", it shows up as changed even if the editor also moved the row.
